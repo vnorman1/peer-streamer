@@ -1,0 +1,16 @@
+{
+  "name": "peer_core",
+  "type": "module",
+  "description": "Wasm-based torrent streaming engine for Peer.",
+  "version": "0.1.0",
+  "files": [
+    "peer_core_bg.wasm",
+    "peer_core.js",
+    "peer_core.d.ts"
+  ],
+  "main": "peer_core.js",
+  "types": "peer_core.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
